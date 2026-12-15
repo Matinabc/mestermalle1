@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A1830">
+<title>مستر بلّه | ساندویچ داغ با نان لواش تازه</title>
+<meta name="description" content="مستر بلّه؛ ساندویچ‌های داغ با نان لواش تازه. قم، بلوار جمهوری اسلامی، خیابان انصارالمهدی، روبروی کوچه ۱۳">
+<meta property="og:title" content="مستر بلّه | ساندویچ داغ با نان لواش تازه">
+<meta property="og:description" content="بلّه ترشی، کتلت، شامی، استیک مرغ، بندری و هات‌داگ. قم، بلوار جمهوری اسلامی.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230A1830'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23E0B455'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header class="top" id="top-bar">
+  <a class="logo" href="#top">مستر بلّه</a>
+  <nav aria-label="ناوبری">
+    <a href="#picks">پیشنهاد ما</a>
+    <a href="#menu">منو</a>
+    <a href="#find">آدرس</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- ================= hero ================= -->
+  <section class="hero">
+    <div class="sky" id="sky" aria-hidden="true"></div>
+
+    <div class="plate-wrap">
+      <svg class="steam" viewBox="0 0 220 120" aria-hidden="true">
+        <path class="s s1" d="M50 120 C30 95 70 80 50 55 S70 15 50 0"/>
+        <path class="s s2" d="M110 120 C90 92 130 76 110 50 S130 10 110 -5"/>
+        <path class="s s3" d="M170 120 C150 96 190 82 170 58 S190 18 170 2"/>
+      </svg>
+      <div class="plate">
+        <div class="char"></div>
+        <div class="plate-text">
+          <span class="mister">مستر</span>
+          <h1 class="word">بلّه</h1>
+        </div>
+      </div>
+    </div>
+
+    <p class="tag">ساندویچ داغ با نان لواش تازه</p>
+    <div class="cta">
+      <a class="btn solid" href="#menu">دیدن منو</a>
+      <a class="btn" href="#find">آدرس ما</a>
+    </div>
+    <a class="scroll" href="#picks" aria-label="پایین‌تر بروید"><i></i></a>
+  </section>
+
+  <!-- ================= picks ================= -->
+  <section class="picks" id="picks">
+    <div class="wrap">
+      <h2 class="sec reveal">پیشنهاد ما</h2>
+      <div class="rail reveal" id="rail"></div>
+    </div>
+  </section>
+
+  <!-- ================= menu ================= -->
+  <section class="menu" id="menu">
+    <div class="wrap narrow">
+      <div class="menu-head reveal">
+        <h2 class="sec">منو</h2>
+        <p>قیمت‌ها به هزار تومان است. با دکمهٔ + آیتم‌ها را به لیست انتخاب اضافه کنید تا جمع مبلغ را ببینید.</p>
+      </div>
+
+      <label class="search reveal">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" id="q" placeholder="جستجو در منو؛ مثلاً شامی یا قارچ" autocomplete="off" aria-label="جستجو در منو">
+      </label>
+
+      <div class="category-nav reveal" id="categoryNav" aria-label="دسته‌بندی غذاها"></div>
+      <p class="category-hint" id="categoryHint">برای دیدن غذاها، یک دسته را انتخاب کنید.</p>
+      <div class="acc" id="acc"></div>
+      <p class="empty" id="empty" hidden>موردی پیدا نشد. نام دیگری را امتحان کنید.</p>
+
+      <div class="notes reveal">
+        <span>تمامی ساندویچ‌ها با نان لواش تازه و داغ می‌باشد</span>
+        <span>پنیر ورقه‌ای گودا موجود می‌باشد</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= find ================= -->
+  <section class="find" id="find">
+    <div class="wrap">
+      <h2 class="sec reveal">آدرس</h2>
+      <p class="addr reveal">قم، بلوار جمهوری اسلامی، خیابان انصارالمهدی،<br>روبروی کوچه ۱۳</p>
+      <p class="hours reveal" id="hours" hidden></p>
+      <div class="map reveal">
+        <iframe id="map" title="نقشه مستر بلّه" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="actions reveal" id="actions">
+        <a class="btn solid" id="route" href="#" target="_blank" rel="noopener">مسیریابی</a>
+        <button class="btn" id="copy" type="button">کپی آدرس</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>مستر بلّه · ساندویچ داغ با نان لواش تازه</footer>
+
+<!-- cart bar -->
+<button class="cartbar" id="cartBar" type="button" aria-haspopup="dialog">
+  <span class="cb-count" id="cbCount">۰</span>
+  <span class="cb-label">لیست انتخاب شما</span>
+  <span class="cb-total" id="cbTotal"></span>
+</button>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-head">
+    <h3 id="sheetTitle">لیست انتخاب شما</h3>
+    <button class="x" id="sheetClose" type="button" aria-label="بستن">×</button>
+  </div>
+  <ul class="lines" id="lines"></ul>
+  <div class="sum"><span>جمع</span><b id="sheetTotal"></b></div>
+  <p class="sheet-note">این لیست فقط برای محاسبهٔ مبلغ است. سفارش را حضوری یا تلفنی ثبت کنید.</p>
+  <div class="sheet-actions">
+    <button class="btn solid" id="copyOrder" type="button">کپی لیست</button>
+    <a class="btn" id="waOrder" href="#" target="_blank" rel="noopener" hidden>ارسال در واتساپ</a>
+    <button class="btn ghost" id="clearCart" type="button">خالی کردن</button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="menu.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
